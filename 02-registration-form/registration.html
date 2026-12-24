@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Student Registration Form</title>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+  <form>
+    <label>Name: <input type="text" required /></label><br /><br />
+    <label>Email: <input type="email" required /></label><br /><br />
+    <label>Phone Number: <input type="tel" required /></label><br /><br />
+    <label>Date of Birth: <input type="date" required /></label><br /><br />
+    Gender:
+    <label><input type="radio" name="gender" value="Female" /> Female</label>
+    <label><input type="radio" name="gender" value="Male" /> Male</label>
+    <label><input type="radio" name="gender" value="Other" /> Other</label><br /><br />
+    <label>Course:
+      <select>
+        <option>BCA</option>
+        <option>B.Sc IT</option>
+        <option>B.Tech</option>
+      </select>
+    </label><br /><br />
+    <button type="submit">Submit</button>
+  </form>
+
+  <h2>Registered Students</h2>
+  <table border="1" cellpadding="8">
+    <tr>
+      <th>Name</th>
+      <th>Roll Number</th>
+      <th>Course</th>
+    </tr>
+    <tr>
+      <td>Aarav Sharma</td>
+      <td>101</td>
+      <td>BCA</td>
+    </tr>
+    <tr>
+      <td>Priya Verma</td>
+      <td>102</td>
+      <td>B.Sc IT</td>
+    </tr>
+    <tr>
+      <td>Rohan Das</td>
+      <td>103</td>
+      <td>B.Tech</td>
+    </tr>
+  </table>
+</body>
+</html>

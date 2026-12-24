@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Student Registration Form</h1>
+    <p class="intro">Please enter your details in the form below.</p>
+    <form id="registrationForm">
+      <label for="name">Full Name</label>
+      <input id="name" name="name" type="text" placeholder="Enter your full name" required>
+      <label for="email">Email Address</label>
+      <input id="email" name="email" type="email" placeholder="name@example.com" required>
+      <label for="phone">Phone Number</label>
+      <input id="phone" name="phone" type="tel" pattern="[0-9]{10}" placeholder="10-digit phone number" required>
+      <label for="dob">Date of Birth</label>
+      <input id="dob" name="dob" type="date" required>
+      <fieldset>
+        <legend>Gender</legend>
+        <label class="inline"><input type="radio" name="gender" value="Female" required> Female</label>
+        <label class="inline"><input type="radio" name="gender" value="Male"> Male</label>
+        <label class="inline"><input type="radio" name="gender" value="Other"> Other</label>
+      </fieldset>
+      <label for="course">Select Course</label>
+      <select id="course" name="course" required>
+        <option value="">-- Choose a course --</option>
+        <option>B.Tech CSE</option>
+        <option>B.Tech IT</option>
+        <option>BCA</option>
+        <option>MCA</option>
+      </select>
+      <button type="submit">Submit Registration</button>
+      <p id="formMessage" role="status"></p>
+    </form>
+    <h2>Registered Students (Sample Data)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Name</th><th>Roll Number</th><th>Course</th></tr></thead>
+        <tbody>
+          <tr><td>Aarav Sharma</td><td>101</td><td>B.Tech CSE</td></tr>
+          <tr><td>Ananya Verma</td><td>102</td><td>BCA</td></tr>
+          <tr><td>Rohan Patel</td><td>103</td><td>B.Tech IT</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
